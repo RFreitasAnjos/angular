@@ -1,0 +1,7 @@
+<h1>{{ title }}</h1> <!-- Interpolação -->
+
+<button (click)="toggleUsers()">
+   {{ showUsers ? 'Ocultar' : 'Mostrar' }} usuários
+</button>
+
+<app-user-list *ngIf="showUsers" [users]="users"></app-user-list>

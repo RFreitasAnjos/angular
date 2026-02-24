@@ -1,0 +1,12 @@
+<h1 class="title-page">API Dashboard</h1>
+
+<div class="loading" *ngIf="loading">Carregando usuários...</div>
+<div class="error" *ngIf="error">Erro ao carregar dados</div>
+
+<ul class="list-users" *ngIf="!loading && !error">
+  <li class="user" *ngFor="let user of users">
+    <strong class="user-name">{{ user.name }}</strong>
+    <p class="user-details">{{ user.email }}</p>
+    <p class="user-company">Empresa: {{ user.company?.name }}</p>
+  </li>
+</ul>

@@ -1,0 +1,10 @@
+<ul>
+  <li 
+    *ngFor="let user of users"
+    [ngClass]="{ active: user.active, inactive: !user.active }">
+
+    {{ user.name }} - 
+    <strong>{{ user.active ? 'Ativo' : 'Inativo' }}</strong>
+
+  </li>
+</ul>
